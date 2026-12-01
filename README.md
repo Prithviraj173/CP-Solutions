@@ -3,7 +3,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 440**
+**Total solved: 441**
 
 ## Codeforces
 
@@ -34,13 +34,13 @@ Solutions by [Sinister007](https://codeforces.com/profile/Sinister007), organize
 
 Solutions organized by primary topic folder.
 
-**Solved: 188**
+**Solved: 189**
 
 | Topic | Solved |
 | --- | --- |
 | [array](./leetcode/array) | 36 |
 | [backtracking](./leetcode/backtracking) | 1 |
-| [binary-search](./leetcode/binary-search) | 12 |
+| [binary-search](./leetcode/binary-search) | 13 |
 | [bit-manipulation](./leetcode/bit-manipulation) | 4 |
 | [breadth-first-search](./leetcode/breadth-first-search) | 3 |
 | [database](./leetcode/database) | 5 |
@@ -94,5 +94,5 @@ Solutions organized by difficulty level.
 | — | 0 |
 
 
-_Last updated: 2026-11-30_
+_Last updated: 2026-12-01_
 <!-- /cf-sync -->
