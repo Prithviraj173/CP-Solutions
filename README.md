@@ -3,7 +3,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 461**
+**Total solved: 462**
 
 ## Codeforces
 
@@ -34,7 +34,7 @@ Solutions by [Sinister007](https://codeforces.com/profile/Sinister007), organize
 
 Solutions organized by primary topic folder.
 
-**Solved: 198**
+**Solved: 199**
 
 | Topic | Solved |
 | --- | --- |
@@ -56,7 +56,7 @@ Solutions organized by primary topic folder.
 | [stack](./leetcode/stack) | 10 |
 | [string](./leetcode/string) | 14 |
 | [tree](./leetcode/tree) | 4 |
-| [two-pointers](./leetcode/two-pointers) | 8 |
+| [two-pointers](./leetcode/two-pointers) | 9 |
 | [union-find](./leetcode/union-find) | 5 |
 
 
@@ -94,5 +94,5 @@ Solutions organized by difficulty level.
 | — | 0 |
 
 
-_Last updated: 2026-12-10_
+_Last updated: 2026-12-11_
 <!-- /cf-sync -->
