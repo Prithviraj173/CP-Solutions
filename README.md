@@ -3,17 +3,17 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 480**
+**Total solved: 481**
 
 ## Codeforces
 
 Solutions by [Sinister007](https://codeforces.com/profile/Sinister007), organized by difficulty rating.
 
-**Solved: 213**
+**Solved: 214**
 
 | Difficulty | Solved |
 | --- | --- |
-| [800](./codeforces/800) | 39 |
+| [800](./codeforces/800) | 40 |
 | [900](./codeforces/900) | 7 |
 | [1000](./codeforces/1000) | 5 |
 | [1100](./codeforces/1100) | 21 |
