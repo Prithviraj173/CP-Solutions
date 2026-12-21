@@ -3,7 +3,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 502**
+**Total solved: 503**
 
 ## Codeforces
 
@@ -34,7 +34,7 @@ Solutions by [Sinister007](https://codeforces.com/profile/Sinister007), organize
 
 Solutions organized by primary topic folder.
 
-**Solved: 210**
+**Solved: 211**
 
 | Topic | Solved |
 | --- | --- |
@@ -44,7 +44,7 @@ Solutions organized by primary topic folder.
 | [bit-manipulation](./leetcode/bit-manipulation) | 4 |
 | [breadth-first-search](./leetcode/breadth-first-search) | 3 |
 | [database](./leetcode/database) | 5 |
-| [dynamic-programming](./leetcode/dynamic-programming) | 30 |
+| [dynamic-programming](./leetcode/dynamic-programming) | 31 |
 | [graph](./leetcode/graph) | 5 |
 | [hash-table](./leetcode/hash-table) | 24 |
 | [heap-priority-queue](./leetcode/heap-priority-queue) | 7 |
