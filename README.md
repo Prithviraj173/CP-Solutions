@@ -3,20 +3,20 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 539**
+**Total solved: 540**
 
 ## Codeforces
 
 Solutions by [Sinister007](https://codeforces.com/profile/Sinister007), organized by difficulty rating.
 
-**Solved: 255**
+**Solved: 256**
 
 | Difficulty | Solved |
 | --- | --- |
 | [800](./codeforces/800) | 48 |
 | [900](./codeforces/900) | 10 |
 | [1000](./codeforces/1000) | 7 |
-| [1100](./codeforces/1100) | 26 |
+| [1100](./codeforces/1100) | 27 |
 | [1200](./codeforces/1200) | 12 |
 | [1300](./codeforces/1300) | 12 |
 | [1400](./codeforces/1400) | 26 |
