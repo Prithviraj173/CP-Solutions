@@ -3,13 +3,13 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 574**
+**Total solved: 575**
 
 ## Codeforces
 
 Solutions by [Sinister007](https://codeforces.com/profile/Sinister007), organized by difficulty rating.
 
-**Solved: 279**
+**Solved: 280**
 
 | Difficulty | Solved |
 | --- | --- |
@@ -21,7 +21,7 @@ Solutions by [Sinister007](https://codeforces.com/profile/Sinister007), organize
 | [1300](./codeforces/1300) | 13 |
 | [1400](./codeforces/1400) | 28 |
 | [1500](./codeforces/1500) | 29 |
-| [1600](./codeforces/1600) | 16 |
+| [1600](./codeforces/1600) | 17 |
 | [1700](./codeforces/1700) | 6 |
 | [1800](./codeforces/1800) | 6 |
 | [1900](./codeforces/1900) | 1 |
